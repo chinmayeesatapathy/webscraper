@@ -21,7 +21,7 @@ export const app = express();
 // =================================
 
 const allowedOrigins = [
-  "https://webscraper-1-sizg.onrender.com/",
+  "https://webscraper-1-sizg.onrender.com",
   "http://localhost:5173",
 ];
 
